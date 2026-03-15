@@ -1,0 +1,72 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+publish/
+*.db
+*.db-shm
+*.db-wal
+App_Data/
+*.userprefs
+*.suo
+*.sln.docstates
+*.DotSettings.user
+_ReSharper.*/
+*.vshost.exe
+*.vshost.exe.config
+*.vshost.exe.manifest
+*.ide/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.editorconfig
+.browserslistrc
+tsconfig.app.json
+tsconfig.spec.json
+angular.json
+package-lock.json
+yarn.lock
+
+# Build & Release
+out/
+Release/
+Debug/
+x64/
+x86/
+
+# Environment
+appsettings.Production.json
+appsettings.Development.json
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Project Specific
+scripts_new/cahier_des_charges_extracted.txt
+scripts_new/cahier_des_charges_full.txt
+scripts_new/cahier_des_charges.txt
+cahier_des_charges.txt
+cahier_des_charges.md
+temp_docx/
+temp_docx.zip
